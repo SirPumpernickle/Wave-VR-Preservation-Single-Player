@@ -6,7 +6,7 @@ Greetings to the Wavers from an age that feels so long ago.  I'll keep my messag
 
 The versions I chose to get working weren't clearly defined. It was more generic time periods that I knew certain experiences and features that existed in those versions, and if people wish to try out the many, many manifests that exist throughout this game's life cycle, the code available here should assist in those endeavors.  Here are the manifest numbers of the versions tested (from SteamDB):
 
-App 453000 
+App 453000
 Depot 453001
 
 Manifest Numbers
@@ -29,6 +29,9 @@ Last Version Released (v0.25.0)
 There may still be a few bugs.  One thing of note is that the WaveMaker booth on the later versions during the tutorial may cause a bit of a lock on the booth if certain of the tutorial templates are selected.  If this occurs, go to the Expanse or a show and come back, or reload the game and server, and the Wakemaker tutorial should be completed.  The WaveMaker presets do not match the image shown due to the preset information was acquired from the server.
 
 I hope you all enjoy this and I'll let Gemini's Readme do the rest of the talking.
+
+EDIT:
+I did forget to mention that the audio for The Glitch Mob show does not work on these versions.  The .wavepkg files are encrypted with AES-256 encryption, and The Glitch Mob is the only show that gets the audio from a .wavepkg file, and the keys for .wavepkg files were provided by the original server.   It is possible for new .wavepkg files to be generated with custom made keys that can be inputted into these servers, so restoral is possible for the show, but that is something not within the goal of this repository as the music is copyrighted.
 
 End Message from SirPumpernickle
 
