@@ -1,5 +1,38 @@
 # WaveServer — TheWaveVR / Wave Local Preservation Emulator (2017–2020)
 
+Message from SirPumpernickle:
+
+Greetings to the Wavers from an age that feels so long ago.  I'll keep my message brief and to the point.  This project was assisted with Gemini 4 Neon.  It did all the programming and research. My role was more that of project manager and quality assurance.  There was an absurd amount of putting on the headset for testing to get as many features working as possible for a single player experience of the game. One of the strangest points of working on this was Gemini randomly saying "This is a really fun preservation project." 
+
+The versions I chose to get working weren't clearly defined. It was more generic time periods that I knew certain experiences and features that existed in those versions, and if people wish to try out the many, many manifests that exist throughout this game's life cycle, the code available here should assist in those endeavors.  Here are the manifest numbers of the versions tested (from SteamDB):
+
+App 453000 
+Depot 453001
+
+Manifest Numbers
+
+June 4, 2018
+5409450837891655062
+
+August 30, 2018
+3083257744087381264
+
+November 1, 2018
+2233104813022460416
+
+December 13, 2019
+4399403021982961866
+
+Last Version Released (v0.25.0)
+7902176575392630657
+
+There may still be a few bugs.  One thing of note is that the WaveMaker booth on the later versions during the tutorial may cause a bit of a lock on the booth if certain of the tutorial templates are selected.  If this occurs, go to the Expanse or a show and come back, or reload the game and server, and the Wakemaker tutorial should be completed.  The WaveMaker presets do not match the image shown due to the preset information was acquired from the server.
+
+I hope you all enjoy this and I'll let Gemini's Readme do the rest of the talking.
+
+End Message from SirPumpernickle
+
+
 Clean-room standalone .NET 10 local server emulator and client patcher for offline preservation of **TheWaveVR / Wave** (Steam AppID `453000`). Supports both the **Photon** era (2017–2018) and the **TWNet / TonTon (Lidgren + MessagePack)** era (2019–2020), plus a built-in **local Google Poly 3D model server** (`.gltf` and `.glb`) and **toggleable Solo Trips**.
 
 > **Clean-room preservation notice:** No Steam DRM is modified or bypassed, and no copyrighted game binaries, assets, or decryption keys are redistributed. Users supply their own Steam-owned copy of Wave, and `WaveClientPatcher.exe` patches `Assembly-CSharp.dll` locally with automatic `.orig.bak` backups.
